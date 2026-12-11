@@ -1,0 +1,10 @@
+{
+  "name": "Шашки по городу: Ночной Драйв",
+  "short_name": "Шашки 2D",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#090a10",
+  "theme_color": "#090a10",
+  "description": "2D аркада про шашки в плотном ночном трафике"
+}
